@@ -292,8 +292,8 @@ const HoomauLandingPage = () => {
 
       <footer className="border-t border-border/80 py-8">
         <div className="container flex flex-col items-center justify-between gap-4 text-sm text-muted-foreground md:flex-row">
-          <p>© {new Date().getFullYear()} HO&apos;OMAU Marketing Digital</p>
-          <p className="flex items-center gap-2"><Globe className="h-4 w-4 text-electric" />Landing pages profissionais para escalar resultados.</p>
+          <p>© {new Date().getFullYear()} HO&apos;OMAU Marketing Digital • Apenas R$597 ou até 12x no cartão.</p>
+          <p className="flex items-center gap-2"><Globe className="h-4 w-4 text-electric" />Landing pages profissionais para gerar clientes e escalar resultados.</p>
         </div>
       </footer>
 
