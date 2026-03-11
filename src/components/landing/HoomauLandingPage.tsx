@@ -129,7 +129,7 @@ const HoomauLandingPage = () => {
                 <a href="https://pay.kiwify.com.br/PxSs9S1" target="_blank" rel="noreferrer">QUERO MINHA LANDING PAGE AGORA</a>
               </Button>
             </div>
-            <p className="mt-4 text-sm text-muted-foreground">Investimento único de R$597 (até 10x no cartão)</p>
+            <p className="mt-4 text-sm text-muted-foreground">Investimento único de R$597 ou até 12x no cartão.</p>
           </div>
 
           <div className="neon-card animate-float p-3">
