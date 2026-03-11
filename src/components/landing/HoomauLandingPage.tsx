@@ -1,17 +1,10 @@
 import { useMemo, useState, type CSSProperties } from "react";
 import { BadgeCheck, CircleDollarSign, Globe, Zap } from "lucide-react";
-import heroMockup from "@/assets/hero-mockup-hoomau.png";
+import heroConversao from "@/assets/hero-hoomau-conversao.png";
 import hoomauLogoBg from "@/assets/hoomau-logo-bg.jpg";
 import LeadAiChatWidget from "@/components/landing/LeadAiChatWidget";
 import { Button } from "@/components/ui/button";
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion";
-
-const quickBenefits = [
-  "Página estratégica pensada para gerar clientes",
-  "Entrega rápida em até 24h",
-  "1 ano de hospedagem gratuito",
-  "Estrutura ideal para tráfego pago",
-];
 
 const opportunityBenefits = [
   "Transformar visitantes em clientes com mais previsibilidade",
@@ -102,36 +95,11 @@ const HoomauLandingPage = () => {
         }}
       >
         <div className="spotlight-layer absolute inset-0" style={spotlightStyle} aria-hidden />
-        <div className="relative grid items-center gap-10 lg:grid-cols-[1.1fr_0.9fr]">
-          <div>
-            <h1 className="text-balance font-body text-4xl font-extrabold leading-[1.05] md:text-6xl">
-              Landing Page Pronta em 24 Horas para Gerar Clientes
-            </h1>
-            <p className="section-copy mt-5 max-w-2xl text-base md:text-xl">
-              Nós desenvolvemos sua página de vendas completa, pronta para captar leads ou fechar vendas — mesmo que você ainda não tenha site.
-            </p>
-
-            <ul className="mt-8 space-y-3">
-              {quickBenefits.map((item) => (
-                <li key={item} className="flex items-center gap-3 text-sm md:text-base">
-                  <BadgeCheck className="h-5 w-5 text-primary" aria-hidden />
-                  <span>{item}</span>
-                </li>
-              ))}
-            </ul>
-
-            <div className="mt-9 flex flex-col gap-3 sm:flex-row">
-              <Button asChild size="lg" className="cta-neon rounded-full px-8">
-                <a href="https://pay.kiwify.com.br/PxSs9S1" target="_blank" rel="noreferrer">QUERO MINHA LANDING PAGE AGORA</a>
-              </Button>
-            </div>
-            <p className="mt-4 text-sm text-muted-foreground">Investimento único de R$597 ou até 12x no cartão.</p>
-          </div>
-
-          <div className="neon-card animate-float p-3">
+        <div className="relative">
+          <div className="neon-card mx-auto max-w-6xl p-3">
             <img
-              src={heroMockup}
-              alt="Mockup de notebook e celular com landing page moderna"
+              src={heroConversao}
+              alt="Landing page de alta conversão em notebook com destaque para geração de clientes"
               loading="lazy"
               className="w-full rounded-xl border"
             />
