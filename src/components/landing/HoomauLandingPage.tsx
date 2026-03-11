@@ -45,23 +45,27 @@ const idealFor = [
 const faqs = [
   {
     q: "A landing page fica pronta em 24h?",
-    a: "Sim, após envio de todo material necessário para criação.",
+    a: "Sim. Após o envio de todo material necessário, sua landing page é entregue em até 24 horas.",
+  },
+  {
+    q: "Quanto custa e como funciona o pagamento?",
+    a: "O investimento é de R$597, com opção de parcelamento em até 12x no cartão.",
+  },
+  {
+    q: "O que está incluso no serviço?",
+    a: "Criação da landing page profissional, estrutura de conversão, publicação online, 1 ano de hospedagem gratuita e suporte inicial.",
   },
   {
     q: "Preciso ter domínio?",
-    a: "Sim. O domínio precisa ficar no nome do cliente para total controle e propriedade.",
-  },
-  {
-    q: "Hospedagem está inclusa?",
-    a: "Sim, 1 ano de hospedagem incluso no pacote.",
+    a: "Sim. O domínio precisa ficar no nome do cliente para garantir total propriedade e segurança da marca.",
   },
   {
     q: "Posso usar para anúncios?",
-    a: "Sim. A estrutura da página é pensada para performance e conversão em tráfego pago.",
+    a: "Sim. A página é estruturada para tráfego pago e pensada para transformar cliques em leads e vendas.",
   },
   {
-    q: "Vocês também fazem tráfego?",
-    a: "Sim. Também oferecemos serviço de gestão de tráfego para escalar resultados.",
+    q: "Vocês fazem gestão de tráfego também?",
+    a: "Sim. Também oferecemos gestão de tráfego, estratégias de marketing e otimização de conversão.",
   },
 ];
 
