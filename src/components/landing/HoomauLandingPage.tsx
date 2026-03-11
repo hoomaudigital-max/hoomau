@@ -108,11 +108,11 @@ const HoomauLandingPage = () => {
               <Rocket className="h-3.5 w-3.5 text-electric" /> Alta conversão
             </p>
             <h1 className="text-balance font-body text-4xl font-extrabold leading-[1.05] md:text-6xl">
-              Crie uma Landing Page Profissional{" "}
-              <span className="bg-brand-gradient bg-clip-text text-transparent">Que Vende Todos os Dias</span> — Mesmo Que Você Ainda Não Tenha Site
+              Crie Uma Landing Page Profissional{" "}
+              <span className="bg-brand-gradient bg-clip-text text-transparent">Que Transforma Visitantes em Clientes</span> — Em Até 24 Horas
             </h1>
             <p className="section-copy mt-5 max-w-2xl text-base md:text-xl">
-              Desenvolvemos sua página de vendas completa em até 24 horas, pronta para captar leads ou fechar vendas — com 1 ano de hospedagem gratuita.
+              Nós desenvolvemos sua página de vendas completa, pronta para captar leads ou fechar vendas — mesmo que você ainda não tenha site.
             </p>
 
             <ul className="mt-8 space-y-3">
