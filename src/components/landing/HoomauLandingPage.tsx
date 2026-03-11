@@ -234,10 +234,10 @@ const HoomauLandingPage = () => {
         <div className="mt-8 grid gap-4 lg:grid-cols-2">
           <article className="neon-card">
             <ul className="space-y-3 text-muted-foreground">
-              <li className="flex items-center justify-between"><span>Landing page profissional</span><strong className="text-foreground">R$1.000 – R$3.000</strong></li>
-              <li className="flex items-center justify-between"><span>Hospedagem anual</span><strong className="text-foreground">~R$360</strong></li>
-              <li className="flex items-center justify-between"><span>Configuração</span><strong className="text-foreground">~R$200</strong></li>
-              <li className="mt-4 border-t pt-4 text-lg text-foreground">Total aproximado: <strong>R$1.500+</strong></li>
+              <li className="flex items-center justify-between text-muted-foreground line-through decoration-destructive/70 decoration-1"><span>Landing page profissional</span><strong className="text-foreground">R$1.000 – R$3.000</strong></li>
+              <li className="flex items-center justify-between text-muted-foreground line-through decoration-destructive/70 decoration-1"><span>Hospedagem anual</span><strong className="text-foreground">~R$360</strong></li>
+              <li className="flex items-center justify-between text-muted-foreground line-through decoration-destructive/70 decoration-1"><span>Configuração</span><strong className="text-foreground">~R$200</strong></li>
+              <li className="mt-4 border-t pt-4 text-xl font-extrabold text-destructive line-through decoration-destructive/80 decoration-2">Total aproximado: <strong>R$2.500+</strong></li>
             </ul>
           </article>
           <article className="neon-card border-primary/50">
