@@ -51,6 +51,10 @@ export default {
           DEFAULT: "hsl(var(--electric))",
           foreground: "hsl(var(--electric-foreground))",
         },
+        success: {
+          DEFAULT: "hsl(var(--success))",
+          foreground: "hsl(var(--success-foreground))",
+        },
         sidebar: {
           DEFAULT: "hsl(var(--sidebar-background))",
           foreground: "hsl(var(--sidebar-foreground))",

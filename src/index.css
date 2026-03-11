@@ -34,6 +34,9 @@ All colors MUST be HSL.
     --electric: 198 100% 54%;
     --electric-foreground: 230 36% 6%;
 
+    --success: 142 76% 45%;
+    --success-foreground: 220 22% 97%;
+
     --destructive: 0 76% 58%;
     --destructive-foreground: 220 22% 96%;
 

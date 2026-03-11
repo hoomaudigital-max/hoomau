@@ -1,5 +1,5 @@
 import { useMemo, useState, type CSSProperties } from "react";
-import { BadgeCheck, CircleDollarSign, Globe, Zap } from "lucide-react";
+import { BadgeCheck, CircleDollarSign, Globe, Quote, Zap } from "lucide-react";
 import heroConversao from "@/assets/hero-hoomau-conversao.png";
 import hoomauLogoBg from "@/assets/hoomau-logo-bg.jpg";
 import LeadAiChatWidget from "@/components/landing/LeadAiChatWidget";
