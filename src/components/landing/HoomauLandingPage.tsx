@@ -122,9 +122,10 @@ const HoomauLandingPage = () => {
           </div>
 
           <div className="mt-6 space-y-4 text-center">
-            <p className="section-copy mx-auto max-w-4xl">
-              Desenvolvemos sua página de vendas completa em até 24 horas, pronta para captar leads ou fechar vendas — com 1 ano de hospedagem gratuita.
-            </p>
+              <p className="section-copy mx-auto max-w-4xl">
+                Desenvolvemos sua página de vendas completa em até 24 horas, pronta para captar leads ou fechar vendas —{" "}
+                <span className="font-extrabold text-accent">com 1 ano de hospedagem gratuita</span>.
+              </p>
 
             <div className="mx-auto grid max-w-3xl gap-2 text-left sm:grid-cols-2">
               {[
