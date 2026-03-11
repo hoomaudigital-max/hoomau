@@ -177,7 +177,7 @@ const HoomauLandingPage = () => {
       </section>
 
       <section className="section-wrap pt-0">
-        <h2 className="section-title">Tudo que você precisa para começar a vender online</h2>
+        <h2 className="section-title">Tudo que você precisa para gerar clientes com mais velocidade</h2>
         <div className="mt-8 grid gap-4 md:grid-cols-2">
           {delivers.map((item) => (
             <article key={item.title} className="neon-card">
