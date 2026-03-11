@@ -189,7 +189,7 @@ const HoomauLandingPage = () => {
       </section>
 
       <section className="section-wrap pt-0">
-        <h2 className="section-title">Como funciona a criação da sua Landing Page</h2>
+        <h2 className="section-title">Como colocamos sua landing page no ar em até 24h</h2>
         <div className="mt-8 grid gap-4 md:grid-cols-2">
           {steps.map((step, index) => (
             <article key={step} className="neon-card flex gap-4">
