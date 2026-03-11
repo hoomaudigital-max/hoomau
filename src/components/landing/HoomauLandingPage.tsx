@@ -21,10 +21,10 @@ const opportunityBenefits = [
 ];
 
 const delivers = [
-  { title: "Landing Page Profissional", description: "Desenvolvida com foco em conversão." },
-  { title: "Entrega Rápida", description: "Página pronta em até 24h." },
-  { title: "Hospedagem Gratuita", description: "1 ano de hospedagem incluso." },
-  { title: "Pronta para Tráfego Pago", description: "Estrutura otimizada para campanhas que performam." },
+  { title: "Landing Page Profissional", description: "Página estratégica pensada para gerar clientes todos os dias." },
+  { title: "Entrega em Até 24h", description: "Após o envio das informações, seu projeto entra em produção imediata." },
+  { title: "Hospedagem Gratuita", description: "Você começa com 1 ano de hospedagem incluso, sem custo adicional." },
+  { title: "Pronta para Tráfego Pago", description: "Estrutura ideal para transformar cliques em leads e oportunidades reais." },
 ];
 
 const steps = [
