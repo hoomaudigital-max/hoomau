@@ -147,10 +147,10 @@ const LeadAiChatWidget = () => {
 
             <div className="mt-3 grid grid-cols-2 gap-2 text-xs">
               <Button asChild variant="secondary" className="rounded-full">
-                <a href="#oferta">Ver oferta</a>
+                <a href={CHECKOUT_URL} target="_blank" rel="noreferrer">Ir para checkout</a>
               </Button>
               <Button asChild variant="secondary" className="rounded-full">
-                <a href="https://wa.me/?text=Ol%C3%A1%2C%20quero%20minha%20landing%20page%20profissional%20da%20HO%27OMAU!" target="_blank" rel="noreferrer">
+                <a href={WHATSAPP_URL} target="_blank" rel="noreferrer">
                   Falar no WhatsApp
                 </a>
               </Button>
