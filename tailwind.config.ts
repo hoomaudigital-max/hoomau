@@ -51,6 +51,10 @@ export default {
           DEFAULT: "hsl(var(--electric))",
           foreground: "hsl(var(--electric-foreground))",
         },
+        success: {
+          DEFAULT: "hsl(var(--success))",
+          foreground: "hsl(var(--success-foreground))",
+        },
         sidebar: {
           DEFAULT: "hsl(var(--sidebar-background))",
           foreground: "hsl(var(--sidebar-foreground))",
@@ -107,12 +111,17 @@ export default {
           "42%": { transform: "scale(1.012)" },
           "56%": { transform: "scale(1)" },
         },
+        "testimonials-marquee": {
+          "0%": { transform: "translateX(-50%)" },
+          "100%": { transform: "translateX(0%)" },
+        },
       },
       animation: {
         "accordion-down": "accordion-down 0.2s ease-out",
         "accordion-up": "accordion-up 0.2s ease-out",
         float: "float 6s ease-in-out infinite",
         "hero-pulse": "hero-pulse 2.8s cubic-bezier(0.4, 0, 0.2, 1) infinite",
+        "testimonials-marquee": "testimonials-marquee 34s linear infinite",
       },
     },
   },

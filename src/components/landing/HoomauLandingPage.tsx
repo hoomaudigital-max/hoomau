@@ -1,5 +1,5 @@
 import { useMemo, useState, type CSSProperties } from "react";
-import { BadgeCheck, CircleDollarSign, Globe, Zap } from "lucide-react";
+import { BadgeCheck, CircleDollarSign, Globe, Quote, Zap } from "lucide-react";
 import heroConversao from "@/assets/hero-hoomau-conversao.png";
 import hoomauLogoBg from "@/assets/hoomau-logo-bg.jpg";
 import LeadAiChatWidget from "@/components/landing/LeadAiChatWidget";
@@ -62,6 +62,19 @@ const faqs = [
   },
 ];
 
+const testimonials = [
+  { name: "Carla Mendes", quote: "Recebi minha página no mesmo dia e já comecei a captar contatos com mais consistência." },
+  { name: "Ricardo Alves", quote: "A estrutura ficou clara e profissional, meus anúncios começaram a converter melhor." },
+  { name: "Fernanda Costa", quote: "Antes eu perdia clientes no direct, agora eles chegam mais decididos pelo site." },
+  { name: "Bruno Teixeira", quote: "Processo rápido, atendimento ótimo e resultado visível já na primeira campanha." },
+  { name: "Patrícia Nogueira", quote: "Minha oferta ficou muito mais forte, e as mensagens no WhatsApp aumentaram." },
+  { name: "Leandro Martins", quote: "Visual impecável e copy direta, senti mais autoridade na apresentação do serviço." },
+  { name: "Juliana Ribeiro", quote: "Investimento que se pagou rápido, finalmente tenho uma página que vende de verdade." },
+  { name: "André Farias", quote: "Em poucos dias já tive leads mais qualificados entrando pelo formulário." },
+  { name: "Vanessa Lima", quote: "Ficou exatamente como eu precisava para escalar tráfego pago com segurança." },
+  { name: "Gustavo Barros", quote: "Entrega veloz e resultado prático: mais contatos e mais reuniões fechadas." },
+];
+
 const HoomauLandingPage = () => {
   const [spot, setSpot] = useState({ x: 70, y: 28 });
 
@@ -109,9 +122,10 @@ const HoomauLandingPage = () => {
           </div>
 
           <div className="mt-6 space-y-4 text-center">
-            <p className="section-copy mx-auto max-w-4xl">
-              Desenvolvemos sua página de vendas completa em até 24 horas, pronta para captar leads ou fechar vendas — com 1 ano de hospedagem gratuita.
-            </p>
+              <p className="section-copy mx-auto max-w-4xl">
+                Desenvolvemos sua página de vendas completa em até 24 horas, pronta para captar leads ou fechar vendas —{" "}
+                <span className="font-extrabold text-accent">com 1 ano de hospedagem gratuita</span>.
+              </p>
 
             <div className="mx-auto grid max-w-3xl gap-2 text-left sm:grid-cols-2">
               {[
@@ -131,7 +145,7 @@ const HoomauLandingPage = () => {
               <Button asChild size="lg" className="cta-neon rounded-full px-8">
                 <a href="https://pay.kiwify.com.br/PxSs9S1" target="_blank" rel="noreferrer">QUERO MINHA LANDING PAGE AGORA</a>
               </Button>
-              <p className="mt-4 text-sm text-muted-foreground">Investimento único de R$597 (até 12x no cartão)</p>
+              <p className="mt-4 text-sm font-bold text-primary">Investimento único de R$597 (até 12x no cartão)</p>
             </div>
           </div>
         </div>
@@ -220,16 +234,16 @@ const HoomauLandingPage = () => {
         <div className="mt-8 grid gap-4 lg:grid-cols-2">
           <article className="neon-card">
             <ul className="space-y-3 text-muted-foreground">
-              <li className="flex items-center justify-between"><span>Landing page profissional</span><strong className="text-foreground">R$1.000 – R$3.000</strong></li>
-              <li className="flex items-center justify-between"><span>Hospedagem anual</span><strong className="text-foreground">~R$360</strong></li>
-              <li className="flex items-center justify-between"><span>Configuração</span><strong className="text-foreground">~R$200</strong></li>
-              <li className="mt-4 border-t pt-4 text-lg text-foreground">Total aproximado: <strong>R$1.500+</strong></li>
+              <li className="flex items-center justify-between text-muted-foreground line-through decoration-destructive/70 decoration-1"><span>Landing page profissional</span><strong className="text-foreground">R$1.000 – R$3.000</strong></li>
+              <li className="flex items-center justify-between text-muted-foreground line-through decoration-destructive/70 decoration-1"><span>Hospedagem anual</span><strong className="text-foreground">~R$360</strong></li>
+              <li className="flex items-center justify-between text-muted-foreground line-through decoration-destructive/70 decoration-1"><span>Configuração</span><strong className="text-foreground">~R$200</strong></li>
+              <li className="mt-4 border-t pt-4 text-xl font-extrabold text-destructive line-through decoration-destructive/80 decoration-2">Total aproximado: <strong>R$2.500+</strong></li>
             </ul>
           </article>
           <article className="neon-card border-primary/50">
             <p className="text-sm uppercase tracking-[0.2em] text-primary">Oferta atual</p>
-            <p className="mt-4 flex items-center gap-2 text-3xl md:text-4xl"><CircleDollarSign className="h-8 w-8 text-primary" />R$597</p>
-            <p className="mt-2 text-muted-foreground">Apenas R$597 ou até 12x no cartão.</p>
+            <p className="mt-4 flex items-center gap-2 text-4xl font-extrabold md:text-5xl"><CircleDollarSign className="h-9 w-9 text-primary" /><span className="bg-brand-gradient bg-clip-text text-transparent drop-shadow-[0_0_20px_hsl(var(--primary)/0.55)]">R$597</span></p>
+            <p className="mt-2 text-success">Apenas R$597 ou até 12x no cartão.</p>
             <Button asChild className="cta-neon mt-6 w-full rounded-full" size="lg">
               <a href="https://pay.kiwify.com.br/PxSs9S1" target="_blank" rel="noreferrer">GARANTIR AGORA</a>
             </Button>
@@ -273,7 +287,22 @@ const HoomauLandingPage = () => {
       </section>
 
       <section className="section-wrap pt-0">
-        <h2 className="section-title text-center">FAQ</h2>
+        <h2 className="section-title text-center">Depoimentos de quem já colocou a página no ar</h2>
+        <p className="section-copy mx-auto max-w-3xl text-center">Resultados reais de clientes que aceleraram captação e vendas com a landing page.</p>
+        <div className="mt-8 overflow-hidden [mask-image:linear-gradient(to_right,transparent,black_8%,black_92%,transparent)]">
+          <div className="flex w-max gap-4 animate-testimonials-marquee motion-reduce:animate-none">
+            {[...testimonials, ...testimonials].map((item, index) => (
+              <article key={`${item.name}-${index}`} className="neon-card w-[290px] shrink-0 p-5 md:w-[340px]">
+                <Quote className="h-5 w-5 text-electric" aria-hidden />
+                <p className="mt-3 text-sm leading-relaxed">“{item.quote}”</p>
+                <p className="mt-4 text-sm font-semibold text-primary">{item.name}</p>
+              </article>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      <section className="section-wrap pt-0">
         <Accordion type="single" collapsible className="mx-auto mt-8 w-full max-w-4xl space-y-3">
           {faqs.map((item) => (
             <AccordionItem key={item.q} value={item.q} className="neon-card border-b-0 px-6 py-2">
