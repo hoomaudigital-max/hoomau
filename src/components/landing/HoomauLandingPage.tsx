@@ -104,7 +104,7 @@ const HoomauLandingPage = () => {
               src={heroConversao}
               alt="Landing page de alta conversão em notebook com destaque para geração de clientes"
               loading="lazy"
-              className="w-full rounded-xl border"
+              className="w-full rounded-xl border animate-hero-pulse motion-reduce:animate-none"
             />
           </div>
 

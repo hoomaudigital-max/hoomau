@@ -109,6 +109,7 @@ export default {
         "accordion-down": "accordion-down 0.2s ease-out",
         "accordion-up": "accordion-up 0.2s ease-out",
         float: "float 6s ease-in-out infinite",
+        "hero-pulse": "hero-pulse 4.2s ease-in-out infinite",
       },
     },
   },
