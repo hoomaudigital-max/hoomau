@@ -210,7 +210,7 @@ const HoomauLandingPage = () => {
       </section>
 
       <section className="section-wrap pt-0">
-        <h2 className="section-title">Essa Landing Page é ideal para:</h2>
+        <h2 className="section-title">Essa landing page é ideal para:</h2>
         <div className="mt-8 grid gap-4 md:grid-cols-2">
           {idealFor.map((item) => (
             <div key={item} className="neon-card flex items-center gap-3">
