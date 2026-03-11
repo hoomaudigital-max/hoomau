@@ -1,4 +1,4 @@
-import { useMemo, useState } from "react";
+import { useMemo, useState, type CSSProperties } from "react";
 import { BadgeCheck, CircleDollarSign, Globe, Rocket, Zap } from "lucide-react";
 import heroMockup from "@/assets/hero-mockup-hoomau.png";
 import { Button } from "@/components/ui/button";
