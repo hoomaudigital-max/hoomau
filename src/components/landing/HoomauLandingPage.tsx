@@ -36,10 +36,10 @@ const steps = [
 ];
 
 const idealFor = [
-  "Empresas que querem vender mais online",
-  "Negócios que querem profissionalizar sua presença digital",
-  "Profissionais que anunciam no Instagram ou Google",
-  "Quem quer captar leads ou clientes automaticamente",
+  "Empresas que querem gerar mais clientes com presença profissional",
+  "Negócios que precisam vender mais sem depender só de redes sociais",
+  "Profissionais que anunciam no Instagram, Facebook ou Google",
+  "Quem quer captar leads e transformar interesse em venda",
 ];
 
 const faqs = [
