@@ -7,10 +7,10 @@ import { Button } from "@/components/ui/button";
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion";
 
 const quickBenefits = [
-  "Página profissional pronta para conversão",
-  "Entrega rápida (até 24h)",
-  "Hospedagem grátis por 1 ano",
-  "Parcelamento em até 10x",
+  "Página estratégica pensada para gerar clientes",
+  "Entrega rápida em até 24h",
+  "1 ano de hospedagem gratuito",
+  "Estrutura ideal para tráfego pago",
 ];
 
 const opportunityBenefits = [
