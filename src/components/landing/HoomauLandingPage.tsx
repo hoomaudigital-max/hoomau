@@ -7,61 +7,65 @@ import { Button } from "@/components/ui/button";
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion";
 
 const quickBenefits = [
-  "Página profissional pronta para conversão",
-  "Entrega rápida (até 24h)",
-  "Hospedagem grátis por 1 ano",
-  "Parcelamento em até 10x",
+  "Página estratégica pensada para gerar clientes",
+  "Entrega rápida em até 24h",
+  "1 ano de hospedagem gratuito",
+  "Estrutura ideal para tráfego pago",
 ];
 
 const opportunityBenefits = [
-  "Apresentar sua oferta com clareza",
-  "Gerar autoridade",
-  "Converter visitantes em leads ou vendas",
-  "Facilitar campanhas de tráfego pago",
+  "Transformar visitantes em clientes com mais previsibilidade",
+  "Passar mais confiança e profissionalismo desde o primeiro clique",
+  "Aumentar suas vendas com uma oferta mais clara",
+  "Facilitar campanhas de tráfego pago com página pronta para conversão",
 ];
 
 const delivers = [
-  { title: "Landing Page Profissional", description: "Desenvolvida com foco em conversão." },
-  { title: "Entrega Rápida", description: "Página pronta em até 24h." },
-  { title: "Hospedagem Gratuita", description: "1 ano de hospedagem incluso." },
-  { title: "Pronta para Tráfego Pago", description: "Estrutura otimizada para campanhas que performam." },
+  { title: "Landing Page Profissional", description: "Página estratégica pensada para gerar clientes todos os dias." },
+  { title: "Entrega em Até 24h", description: "Após o envio das informações, seu projeto entra em produção imediata." },
+  { title: "Hospedagem Gratuita", description: "Você começa com 1 ano de hospedagem incluso, sem custo adicional." },
+  { title: "Pronta para Tráfego Pago", description: "Estrutura ideal para transformar cliques em leads e oportunidades reais." },
 ];
 
 const steps = [
-  "Você realiza a compra",
-  "Envia informações do seu negócio",
-  "Criamos sua landing page",
-  "Publicamos sua página online",
-  "Domínio: não incluso (fica no nome do cliente)",
+  "Você garante sua landing page",
+  "Envia as informações essenciais do seu negócio",
+  "Nossa equipe cria sua página com foco em conversão",
+  "Publicamos tudo online em até 24h",
+  "Seu domínio fica no seu nome (mais segurança para sua marca)",
 ];
 
 const idealFor = [
-  "Empresas que querem vender mais online",
-  "Negócios que querem profissionalizar sua presença digital",
-  "Profissionais que anunciam no Instagram ou Google",
-  "Quem quer captar leads ou clientes automaticamente",
+  "Empresas que querem gerar mais clientes com presença profissional",
+  "Negócios que precisam vender mais sem depender só de redes sociais",
+  "Profissionais que anunciam no Instagram, Facebook ou Google",
+  "Quem quer captar leads e transformar interesse em venda",
 ];
 
 const faqs = [
   {
     q: "A landing page fica pronta em 24h?",
-    a: "Sim, após envio de todo material necessário para criação.",
+    a: "Sim. Após o envio de todo material necessário, sua landing page é entregue em até 24 horas.",
+  },
+  {
+    q: "Quanto custa e como funciona o pagamento?",
+    a: "O investimento é de R$597, com opção de parcelamento em até 12x no cartão.",
+  },
+  {
+    q: "O que está incluso no serviço?",
+    a: "Criação da landing page profissional, estrutura de conversão, publicação online, 1 ano de hospedagem gratuita e suporte inicial.",
   },
   {
     q: "Preciso ter domínio?",
-    a: "Sim. O domínio precisa ficar no nome do cliente para total controle e propriedade.",
-  },
-  {
-    q: "Hospedagem está inclusa?",
-    a: "Sim, 1 ano de hospedagem incluso no pacote.",
+    a: "Sim. O domínio precisa ficar no nome do cliente para garantir total propriedade e segurança da marca.",
   },
   {
     q: "Posso usar para anúncios?",
-    a: "Sim. A estrutura da página é pensada para performance e conversão em tráfego pago.",
+    a: "Sim. A página é estruturada para tráfego pago e pensada para transformar cliques em leads e vendas.",
   },
   {
-    q: "Vocês também fazem tráfego?",
-    a: "Sim. Também oferecemos serviço de gestão de tráfego para escalar resultados.",
+    q: "Vocês fazem gestão de tráfego também?",
+    a: "Sim. Também oferecemos gestão de tráfego, estratégias de marketing e otimização de conversão.",
   },
 ];
 
@@ -104,11 +108,11 @@ const HoomauLandingPage = () => {
               <Rocket className="h-3.5 w-3.5 text-electric" /> Alta conversão
             </p>
             <h1 className="text-balance font-body text-4xl font-extrabold leading-[1.05] md:text-6xl">
-              Crie uma Landing Page Profissional{" "}
-              <span className="bg-brand-gradient bg-clip-text text-transparent">Que Vende Todos os Dias</span> — Mesmo Que Você Ainda Não Tenha Site
+              Crie Uma Landing Page Profissional{" "}
+              <span className="bg-brand-gradient bg-clip-text text-transparent">Que Transforma Visitantes em Clientes</span> — Em Até 24 Horas
             </h1>
             <p className="section-copy mt-5 max-w-2xl text-base md:text-xl">
-              Desenvolvemos sua página de vendas completa em até 24 horas, pronta para captar leads ou fechar vendas — com 1 ano de hospedagem gratuita.
+              Nós desenvolvemos sua página de vendas completa, pronta para captar leads ou fechar vendas — mesmo que você ainda não tenha site.
             </p>
 
             <ul className="mt-8 space-y-3">
@@ -125,7 +129,7 @@ const HoomauLandingPage = () => {
                 <a href="https://pay.kiwify.com.br/PxSs9S1" target="_blank" rel="noreferrer">QUERO MINHA LANDING PAGE AGORA</a>
               </Button>
             </div>
-            <p className="mt-4 text-sm text-muted-foreground">Investimento único de R$597 (até 10x no cartão)</p>
+            <p className="mt-4 text-sm text-muted-foreground">Investimento único de R$597 ou até 12x no cartão.</p>
           </div>
 
           <div className="neon-card animate-float p-3">
@@ -149,19 +153,19 @@ const HoomauLandingPage = () => {
         />
         <div className="pointer-events-none absolute inset-0 z-0 bg-background/40" aria-hidden />
         <div className="neon-card relative z-10 mx-auto max-w-5xl">
-          <h2 className="section-title">A maioria dos negócios perde clientes todos os dias por não ter uma página profissional.</h2>
+          <h2 className="section-title">Sem uma página profissional, você perde clientes todos os dias.</h2>
           <p className="section-copy">
-            Se você depende apenas de Instagram, WhatsApp ou links espalhados, provavelmente está perdendo oportunidades de venda, parecendo menos profissional que seus concorrentes e fazendo clientes desistirem antes de comprar.
+            Se você depende só de Instagram, WhatsApp ou links soltos, sua oferta perde força, sua marca parece menos confiável e muitos clientes desistem antes de falar com você.
           </p>
           <p className="section-copy">
-            Hoje, quando alguém descobre sua empresa, a primeira coisa que ele faz é procurar uma página confiável. Sem isso, a venda simplesmente não acontece.
+            Hoje, quem transmite confiança e clareza na primeira visita vende mais rápido. A sua landing page faz exatamente isso.
           </p>
         </div>
       </section>
 
       <section className="section-wrap pt-0">
-        <h2 className="section-title">Uma Landing Page bem feita pode transformar visitantes em clientes automaticamente.</h2>
-        <p className="section-copy">Com uma estrutura estratégica, sua oferta ganha clareza e confiança para converter todos os dias.</p>
+        <h2 className="section-title">Uma landing page certa transforma interesse em cliente.</h2>
+        <p className="section-copy">Com estrutura estratégica, sua oferta fica clara, sua marca ganha confiança e suas chances de venda aumentam.</p>
         <div className="mt-8 grid gap-4 md:grid-cols-2">
           {opportunityBenefits.map((item) => (
             <div key={item} className="neon-card flex items-center gap-3">
@@ -173,7 +177,7 @@ const HoomauLandingPage = () => {
       </section>
 
       <section className="section-wrap pt-0">
-        <h2 className="section-title">Tudo que você precisa para começar a vender online</h2>
+        <h2 className="section-title">Tudo que você precisa para gerar clientes com mais velocidade</h2>
         <div className="mt-8 grid gap-4 md:grid-cols-2">
           {delivers.map((item) => (
             <article key={item.title} className="neon-card">
@@ -185,7 +189,7 @@ const HoomauLandingPage = () => {
       </section>
 
       <section className="section-wrap pt-0">
-        <h2 className="section-title">Como funciona a criação da sua Landing Page</h2>
+        <h2 className="section-title">Como colocamos sua landing page no ar em até 24h</h2>
         <div className="mt-8 grid gap-4 md:grid-cols-2">
           {steps.map((step, index) => (
             <article key={step} className="neon-card flex gap-4">
@@ -199,14 +203,14 @@ const HoomauLandingPage = () => {
         <div className="neon-card mt-6">
           <h3 className="text-xl">Domínio</h3>
           <p className="mt-2 text-muted-foreground">
-            O domínio não está incluso pois precisa ficar no nome do cliente. Custo médio aproximado: R$40 por ano.
+            O domínio não está incluso porque precisa ficar no nome do cliente. Custo médio aproximado: R$40 por ano.
           </p>
           <p className="mt-3 text-sm text-muted-foreground">Pode ser comprado em Registro.br, Hostinger ou GoDaddy.</p>
         </div>
       </section>
 
       <section className="section-wrap pt-0">
-        <h2 className="section-title">Essa Landing Page é ideal para:</h2>
+        <h2 className="section-title">Essa landing page é ideal para:</h2>
         <div className="mt-8 grid gap-4 md:grid-cols-2">
           {idealFor.map((item) => (
             <div key={item} className="neon-card flex items-center gap-3">
@@ -218,7 +222,7 @@ const HoomauLandingPage = () => {
       </section>
 
       <section className="section-wrap pt-0">
-        <h2 className="section-title">Quanto custaria criar isso separadamente?</h2>
+        <h2 className="section-title">Quanto custaria gerar esse resultado separadamente?</h2>
         <div className="mt-8 grid gap-4 lg:grid-cols-2">
           <article className="neon-card">
             <ul className="space-y-3 text-muted-foreground">
@@ -231,7 +235,7 @@ const HoomauLandingPage = () => {
           <article className="neon-card border-primary/50">
             <p className="text-sm uppercase tracking-[0.2em] text-primary">Oferta atual</p>
             <p className="mt-4 flex items-center gap-2 text-3xl md:text-4xl"><CircleDollarSign className="h-8 w-8 text-primary" />R$597</p>
-            <p className="mt-2 text-muted-foreground">ou até 10x no cartão</p>
+            <p className="mt-2 text-muted-foreground">Apenas R$597 ou até 12x no cartão.</p>
             <Button asChild className="cta-neon mt-6 w-full rounded-full" size="lg">
               <a href="https://pay.kiwify.com.br/PxSs9S1" target="_blank" rel="noreferrer">GARANTIR AGORA</a>
             </Button>
@@ -241,14 +245,14 @@ const HoomauLandingPage = () => {
 
       <section id="oferta" className="section-wrap pt-0">
         <div className="neon-card border-primary/50 text-center">
-          <h2 className="section-title">Tenha sua Landing Page profissional em até 24 horas</h2>
+          <h2 className="section-title">Tenha sua landing page profissional em até 24 horas</h2>
           <div className="mt-8 grid gap-4 text-left md:grid-cols-2">
             {[
-              "landing page profissional",
-              "estrutura pensada para conversão",
-              "publicação online",
-              "hospedagem grátis por 1 ano",
-              "suporte inicial",
+              "landing page profissional pensada para gerar clientes",
+              "estrutura estratégica focada em conversão",
+              "publicação online rápida",
+              "1 ano de hospedagem gratuita",
+              "suporte inicial para começar com segurança",
             ].map((item) => (
               <div key={item} className="flex items-center gap-3 rounded-xl border bg-secondary/40 p-4">
                 <BadgeCheck className="h-5 w-5 text-electric" aria-hidden />
@@ -261,7 +265,7 @@ const HoomauLandingPage = () => {
 
       <section className="section-wrap pt-0 text-center">
         <h2 className="section-title">QUERO MINHA LANDING PAGE</h2>
-        <p className="section-copy mx-auto max-w-xl">Apenas R$597 ou até 10x no cartão</p>
+        <p className="section-copy mx-auto max-w-xl">Apenas R$597 ou até 12x no cartão.</p>
         <div className="mt-8 flex flex-col items-center justify-center gap-3 sm:flex-row">
           <Button asChild size="lg" className="cta-neon rounded-full px-10">
             <a href="https://pay.kiwify.com.br/PxSs9S1" target="_blank" rel="noreferrer">QUERO MINHA LANDING PAGE</a>
@@ -288,8 +292,8 @@ const HoomauLandingPage = () => {
 
       <footer className="border-t border-border/80 py-8">
         <div className="container flex flex-col items-center justify-between gap-4 text-sm text-muted-foreground md:flex-row">
-          <p>© {new Date().getFullYear()} HO&apos;OMAU Marketing Digital</p>
-          <p className="flex items-center gap-2"><Globe className="h-4 w-4 text-electric" />Landing pages profissionais para escalar resultados.</p>
+          <p>© {new Date().getFullYear()} HO&apos;OMAU Marketing Digital • Apenas R$597 ou até 12x no cartão.</p>
+          <p className="flex items-center gap-2"><Globe className="h-4 w-4 text-electric" />Landing pages profissionais para gerar clientes e escalar resultados.</p>
         </div>
       </footer>
 

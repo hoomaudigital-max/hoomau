@@ -34,7 +34,7 @@ const knowledgeBase = [
   },
   {
     keywords: ["preço", "valor", "custa", "597"],
-    answer: `O investimento é R$597 (até 10x no cartão). Você pode garantir agora aqui: ${CHECKOUT_URL}`,
+    answer: `O investimento é R$597 (até 12x no cartão). Você pode garantir agora aqui: ${CHECKOUT_URL}`,
   },
   {
     keywords: ["prazo", "24h", "entrega"],
