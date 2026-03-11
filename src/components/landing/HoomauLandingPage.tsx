@@ -115,7 +115,7 @@ const HoomauLandingPage = () => {
                 "Página profissional pronta para conversão",
                 "Entrega rápida (até 24h)",
                 "Hospedagem grátis por 1 ano",
-                "Parcelamento em até 10x",
+                "Parcelamento em até 12x",
               ].map((item) => (
                 <div key={item} className="neon-card flex items-center gap-2 p-2.5">
                   <BadgeCheck className="h-4 w-4 text-primary" aria-hidden />
@@ -128,7 +128,7 @@ const HoomauLandingPage = () => {
               <Button asChild size="lg" className="cta-neon rounded-full px-8">
                 <a href="https://pay.kiwify.com.br/PxSs9S1" target="_blank" rel="noreferrer">QUERO MINHA LANDING PAGE AGORA</a>
               </Button>
-              <p className="mt-4 text-sm text-muted-foreground">Investimento único de R$597 (até 10x no cartão)</p>
+              <p className="mt-4 text-sm text-muted-foreground">Investimento único de R$597 (até 12x no cartão)</p>
             </div>
           </div>
         </div>
