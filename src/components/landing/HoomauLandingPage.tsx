@@ -143,7 +143,7 @@ const HoomauLandingPage = () => {
           alt=""
           aria-hidden
           loading="lazy"
-          className="pointer-events-none absolute left-1/2 top-1/2 w-[min(92%,760px)] -translate-x-1/2 -translate-y-1/2 opacity-[0.05]"
+          className="pointer-events-none absolute inset-0 z-0 h-full w-full object-contain opacity-[0.10] mix-blend-screen"
         />
         <div className="neon-card relative z-10">
           <h2 className="section-title">A maioria dos negócios perde clientes todos os dias por não ter uma página profissional.</h2>
