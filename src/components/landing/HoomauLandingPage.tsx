@@ -1,6 +1,7 @@
 import { useMemo, useState, type CSSProperties } from "react";
 import { BadgeCheck, CircleDollarSign, Globe, Rocket, Zap } from "lucide-react";
 import heroMockup from "@/assets/hero-mockup-hoomau.png";
+import hoomauLogoBg from "@/assets/hoomau-logo-bg.jpg";
 import { Button } from "@/components/ui/button";
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion";
 
@@ -136,8 +137,15 @@ const HoomauLandingPage = () => {
         </div>
       </section>
 
-      <section className="section-wrap">
-        <div className="neon-card">
+      <section className="section-wrap relative">
+        <img
+          src={hoomauLogoBg}
+          alt=""
+          aria-hidden
+          loading="lazy"
+          className="pointer-events-none absolute left-1/2 top-1/2 w-[min(92%,760px)] -translate-x-1/2 -translate-y-1/2 opacity-[0.05]"
+        />
+        <div className="neon-card relative z-10">
           <h2 className="section-title">A maioria dos negócios perde clientes todos os dias por não ter uma página profissional.</h2>
           <p className="section-copy">
             Se você depende apenas de Instagram, WhatsApp ou links espalhados, provavelmente está perdendo oportunidades de venda, parecendo menos profissional que seus concorrentes e fazendo clientes desistirem antes de comprar.
