@@ -7,9 +7,9 @@ export default {
   theme: {
     container: {
       center: true,
-      padding: "2rem",
+      padding: "1.25rem",
       screens: {
-        "2xl": "1400px",
+        "2xl": "1280px",
       },
     },
     extend: {
@@ -47,6 +47,10 @@ export default {
           DEFAULT: "hsl(var(--card))",
           foreground: "hsl(var(--card-foreground))",
         },
+        electric: {
+          DEFAULT: "hsl(var(--electric))",
+          foreground: "hsl(var(--electric-foreground))",
+        },
         sidebar: {
           DEFAULT: "hsl(var(--sidebar-background))",
           foreground: "hsl(var(--sidebar-foreground))",
@@ -57,6 +61,18 @@ export default {
           border: "hsl(var(--sidebar-border))",
           ring: "hsl(var(--sidebar-ring))",
         },
+      },
+      fontFamily: {
+        display: ["Orbitron", "sans-serif"],
+        body: ["Manrope", "sans-serif"],
+      },
+      backgroundImage: {
+        "brand-gradient": "linear-gradient(135deg, hsl(var(--primary)), hsl(var(--electric)))",
+        "hero-fade": "radial-gradient(circle at 20% 20%, hsl(var(--primary) / 0.28), transparent 55%), radial-gradient(circle at 85% 10%, hsl(var(--electric) / 0.22), transparent 52%)",
+      },
+      boxShadow: {
+        neon: "0 0 0 1px hsl(var(--border)), 0 0 45px hsl(var(--primary) / 0.25)",
+        electric: "0 0 40px hsl(var(--electric) / 0.26)",
       },
       borderRadius: {
         lg: "var(--radius)",
@@ -80,10 +96,15 @@ export default {
             height: "0",
           },
         },
+        float: {
+          "0%, 100%": { transform: "translateY(0px)" },
+          "50%": { transform: "translateY(-8px)" },
+        },
       },
       animation: {
         "accordion-down": "accordion-down 0.2s ease-out",
         "accordion-up": "accordion-up 0.2s ease-out",
+        float: "float 6s ease-in-out infinite",
       },
     },
   },
