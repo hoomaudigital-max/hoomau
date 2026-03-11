@@ -1,17 +1,10 @@
 import { useMemo, useState, type CSSProperties } from "react";
 import { BadgeCheck, CircleDollarSign, Globe, Zap } from "lucide-react";
-import heroMockup from "@/assets/hero-mockup-hoomau.png";
+import heroConversao from "@/assets/hero-hoomau-conversao.png";
 import hoomauLogoBg from "@/assets/hoomau-logo-bg.jpg";
 import LeadAiChatWidget from "@/components/landing/LeadAiChatWidget";
 import { Button } from "@/components/ui/button";
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion";
-
-const quickBenefits = [
-  "Página estratégica pensada para gerar clientes",
-  "Entrega rápida em até 24h",
-  "1 ano de hospedagem gratuito",
-  "Estrutura ideal para tráfego pago",
-];
 
 const opportunityBenefits = [
   "Transformar visitantes em clientes com mais previsibilidade",
