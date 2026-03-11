@@ -153,12 +153,12 @@ const HoomauLandingPage = () => {
         />
         <div className="pointer-events-none absolute inset-0 z-0 bg-background/40" aria-hidden />
         <div className="neon-card relative z-10 mx-auto max-w-5xl">
-          <h2 className="section-title">A maioria dos negócios perde clientes todos os dias por não ter uma página profissional.</h2>
+          <h2 className="section-title">Sem uma página profissional, você perde clientes todos os dias.</h2>
           <p className="section-copy">
-            Se você depende apenas de Instagram, WhatsApp ou links espalhados, provavelmente está perdendo oportunidades de venda, parecendo menos profissional que seus concorrentes e fazendo clientes desistirem antes de comprar.
+            Se você depende só de Instagram, WhatsApp ou links soltos, sua oferta perde força, sua marca parece menos confiável e muitos clientes desistem antes de falar com você.
           </p>
           <p className="section-copy">
-            Hoje, quando alguém descobre sua empresa, a primeira coisa que ele faz é procurar uma página confiável. Sem isso, a venda simplesmente não acontece.
+            Hoje, quem transmite confiança e clareza na primeira visita vende mais rápido. A sua landing page faz exatamente isso.
           </p>
         </div>
       </section>
