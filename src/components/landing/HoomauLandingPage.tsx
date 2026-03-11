@@ -103,10 +103,11 @@ const HoomauLandingPage = () => {
             <p className="mb-4 inline-flex items-center gap-2 rounded-full border px-3 py-1 text-xs uppercase tracking-[0.24em] text-muted-foreground">
               <Rocket className="h-3.5 w-3.5 text-electric" /> Alta conversão
             </p>
-            <h1 className="section-title text-3xl md:text-5xl">
-              Crie uma Landing Page Profissional Que Vende Todos os Dias — Mesmo Que Você Ainda Não Tenha Site
+            <h1 className="text-balance font-body text-4xl font-extrabold leading-[1.05] md:text-6xl">
+              Crie uma Landing Page Profissional{" "}
+              <span className="bg-brand-gradient bg-clip-text text-transparent">Que Vende Todos os Dias</span> — Mesmo Que Você Ainda Não Tenha Site
             </h1>
-            <p className="section-copy">
+            <p className="section-copy mt-5 max-w-2xl text-base md:text-xl">
               Desenvolvemos sua página de vendas completa em até 24 horas, pronta para captar leads ou fechar vendas — com 1 ano de hospedagem gratuita.
             </p>
 
@@ -138,15 +139,16 @@ const HoomauLandingPage = () => {
         </div>
       </section>
 
-      <section className="section-wrap relative">
+      <section className="section-wrap relative pt-8 md:pt-12">
         <img
           src={hoomauLogoBg}
           alt=""
           aria-hidden
           loading="lazy"
-          className="pointer-events-none absolute inset-0 z-0 h-full w-full object-contain opacity-[0.10] mix-blend-screen"
+          className="pointer-events-none absolute inset-0 z-0 h-full w-full object-cover object-center opacity-20"
         />
-        <div className="neon-card relative z-10">
+        <div className="pointer-events-none absolute inset-0 z-0 bg-background/40" aria-hidden />
+        <div className="neon-card relative z-10 mx-auto max-w-5xl">
           <h2 className="section-title">A maioria dos negócios perde clientes todos os dias por não ter uma página profissional.</h2>
           <p className="section-copy">
             Se você depende apenas de Instagram, WhatsApp ou links espalhados, provavelmente está perdendo oportunidades de venda, parecendo menos profissional que seus concorrentes e fazendo clientes desistirem antes de comprar.
