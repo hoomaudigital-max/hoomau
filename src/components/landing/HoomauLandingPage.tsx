@@ -265,7 +265,7 @@ const HoomauLandingPage = () => {
 
       <section className="section-wrap pt-0 text-center">
         <h2 className="section-title">QUERO MINHA LANDING PAGE</h2>
-        <p className="section-copy mx-auto max-w-xl">Apenas R$597 ou até 10x no cartão</p>
+        <p className="section-copy mx-auto max-w-xl">Apenas R$597 ou até 12x no cartão.</p>
         <div className="mt-8 flex flex-col items-center justify-center gap-3 sm:flex-row">
           <Button asChild size="lg" className="cta-neon rounded-full px-10">
             <a href="https://pay.kiwify.com.br/PxSs9S1" target="_blank" rel="noreferrer">QUERO MINHA LANDING PAGE</a>
