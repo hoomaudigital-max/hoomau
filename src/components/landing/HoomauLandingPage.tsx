@@ -290,6 +290,8 @@ const HoomauLandingPage = () => {
           <p className="flex items-center gap-2"><Globe className="h-4 w-4 text-electric" />Landing pages profissionais para escalar resultados.</p>
         </div>
       </footer>
+
+      <LeadAiChatWidget />
     </main>
   );
 };
