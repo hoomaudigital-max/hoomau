@@ -1,5 +1,5 @@
 import { useMemo, useState, type CSSProperties } from "react";
-import { BadgeCheck, CircleDollarSign, Globe, Rocket, Zap } from "lucide-react";
+import { BadgeCheck, CircleDollarSign, Globe, Zap } from "lucide-react";
 import heroMockup from "@/assets/hero-mockup-hoomau.png";
 import hoomauLogoBg from "@/assets/hoomau-logo-bg.jpg";
 import LeadAiChatWidget from "@/components/landing/LeadAiChatWidget";
@@ -104,12 +104,8 @@ const HoomauLandingPage = () => {
         <div className="spotlight-layer absolute inset-0" style={spotlightStyle} aria-hidden />
         <div className="relative grid items-center gap-10 lg:grid-cols-[1.1fr_0.9fr]">
           <div>
-            <p className="mb-4 inline-flex items-center gap-2 rounded-full border px-3 py-1 text-xs uppercase tracking-[0.24em] text-muted-foreground">
-              <Rocket className="h-3.5 w-3.5 text-electric" /> Alta conversão
-            </p>
             <h1 className="text-balance font-body text-4xl font-extrabold leading-[1.05] md:text-6xl">
-              Crie Uma Landing Page Profissional{" "}
-              <span className="bg-brand-gradient bg-clip-text text-transparent">Que Transforma Visitantes em Clientes</span> — Em Até 24 Horas
+              Landing Page Pronta em 24 Horas para Gerar Clientes
             </h1>
             <p className="section-copy mt-5 max-w-2xl text-base md:text-xl">
               Nós desenvolvemos sua página de vendas completa, pronta para captar leads ou fechar vendas — mesmo que você ainda não tenha site.
