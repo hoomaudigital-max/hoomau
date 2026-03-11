@@ -233,7 +233,7 @@ const HoomauLandingPage = () => {
             <p className="mt-4 flex items-center gap-2 text-3xl md:text-4xl"><CircleDollarSign className="h-8 w-8 text-primary" />R$597</p>
             <p className="mt-2 text-muted-foreground">ou até 10x no cartão</p>
             <Button asChild className="cta-neon mt-6 w-full rounded-full" size="lg">
-              <a href="#oferta">GARANTIR AGORA</a>
+              <a href="https://pay.kiwify.com.br/PxSs9S1" target="_blank" rel="noreferrer">GARANTIR AGORA</a>
             </Button>
           </article>
         </div>
