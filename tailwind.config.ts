@@ -102,7 +102,10 @@ export default {
         },
         "hero-pulse": {
           "0%, 100%": { transform: "scale(1)" },
-          "50%": { transform: "scale(1.015)" },
+          "14%": { transform: "scale(1.018)" },
+          "28%": { transform: "scale(1)" },
+          "42%": { transform: "scale(1.012)" },
+          "56%": { transform: "scale(1)" },
         },
       },
       animation: {
