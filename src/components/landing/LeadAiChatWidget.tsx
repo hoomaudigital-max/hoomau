@@ -12,34 +12,63 @@ type ChatMessage = {
   text: string;
 };
 
+const CHECKOUT_URL = "https://pay.kiwify.com.br/PxSs9S1";
+const WHATSAPP_URL = "https://wa.me/5521994688431";
+
 const starterMessages: ChatMessage[] = [
   {
     id: "welcome",
     role: "assistant",
-    text: "Oi! Sou a IA da HO'OMAU 👋 Posso te ajudar com prazo, valor, domínio e como sua landing pode vender mais.",
+    text: "Oi! Sou a IA da HO'OMAU 👋 Posso tirar suas dúvidas e te ajudar a decidir rápido. Se quiser, já te envio checkout e WhatsApp.",
+  },
+];
+
+const knowledgeBase = [
+  {
+    keywords: ["o que exatamente", "o que vocês fazem", "serviço"],
+    answer: "Nós criamos landing pages profissionais para apresentar sua oferta com clareza, gerar credibilidade e converter visitantes em clientes.",
+  },
+  {
+    keywords: ["o que é landing", "landing page"],
+    answer: "Landing page é uma página focada em conversão: captar leads, vender produtos/serviços e performar melhor em tráfego pago.",
+  },
+  {
+    keywords: ["preço", "valor", "custa", "597"],
+    answer: `O investimento é R$597 (até 10x no cartão). Você pode garantir agora aqui: ${CHECKOUT_URL}`,
+  },
+  {
+    keywords: ["prazo", "24h", "entrega"],
+    answer: "Sim. Após o envio das informações do negócio (textos e imagens), entregamos sua landing page em até 24 horas.",
+  },
+  {
+    keywords: ["incluso", "inclui", "inclusa", "hospedagem"],
+    answer: "Inclui criação da landing page, estrutura de conversão, publicação, 1 ano de hospedagem gratuita e suporte inicial.",
+  },
+  {
+    keywords: ["domínio", "dominio"],
+    answer: "O domínio precisa ficar no seu nome. Custo médio: R$40/ano. Você pode comprar em Registro.br, Hostinger ou GoDaddy.",
+  },
+  {
+    keywords: ["anúncio", "anuncio", "tráfego", "trafego", "ads"],
+    answer: "Sim, a página é pensada para anúncios no Instagram, Facebook e Google Ads, com foco em conversão.",
+  },
+  {
+    keywords: ["gestão", "gestao", "tráfego pago", "trafego pago"],
+    answer: "Sim. Além da landing page, também oferecemos gestão de tráfego pago, estratégias de marketing e otimização de conversão.",
+  },
+  {
+    keywords: ["texto", "copy", "logo", "identidade visual", "informações", "informacoes"],
+    answer: "Se você ainda não tiver tudo pronto, te orientamos no envio do essencial: nome da empresa, oferta, público, textos (se tiver), imagens e logo (se tiver).",
   },
 ];
 
 const getAssistantReply = (question: string) => {
   const normalized = question.toLowerCase();
+  const match = knowledgeBase.find((item) => item.keywords.some((keyword) => normalized.includes(keyword)));
 
-  if (normalized.includes("preço") || normalized.includes("valor") || normalized.includes("custa")) {
-    return "Hoje a oferta é R$597 (até 10x no cartão), com landing profissional + publicação + 1 ano de hospedagem. Quer que eu te mostre o que está incluso?";
-  }
+  if (match) return match.answer;
 
-  if (normalized.includes("prazo") || normalized.includes("24h") || normalized.includes("entrega")) {
-    return "A entrega é em até 24h após você enviar as informações do negócio. É um processo rápido para você começar a converter o quanto antes.";
-  }
-
-  if (normalized.includes("domínio")) {
-    return "O domínio fica no seu nome (mais segurança para sua marca). O custo médio é cerca de R$40/ano em Registro.br, Hostinger ou GoDaddy.";
-  }
-
-  if (normalized.includes("tráfego") || normalized.includes("anúncio") || normalized.includes("ads")) {
-    return "Sim! A estrutura já é pensada para tráfego pago e conversão. Isso facilita transformar clique em lead ou venda.";
-  }
-
-  return "Perfeito. A melhor forma de acelerar seu resultado é garantir a landing hoje e já iniciar a coleta das informações para publicação rápida em até 24h.";
+  return `Posso te ajudar com preço, prazo, domínio e anúncios. Se já quiser avançar: Checkout ${CHECKOUT_URL} ou WhatsApp ${WHATSAPP_URL}`;
 };
 
 const LeadAiChatWidget = () => {
@@ -118,10 +147,10 @@ const LeadAiChatWidget = () => {
 
             <div className="mt-3 grid grid-cols-2 gap-2 text-xs">
               <Button asChild variant="secondary" className="rounded-full">
-                <a href="#oferta">Ver oferta</a>
+                <a href={CHECKOUT_URL} target="_blank" rel="noreferrer">Ir para checkout</a>
               </Button>
               <Button asChild variant="secondary" className="rounded-full">
-                <a href="https://wa.me/?text=Ol%C3%A1%2C%20quero%20minha%20landing%20page%20profissional%20da%20HO%27OMAU!" target="_blank" rel="noreferrer">
+                <a href={WHATSAPP_URL} target="_blank" rel="noreferrer">
                   Falar no WhatsApp
                 </a>
               </Button>

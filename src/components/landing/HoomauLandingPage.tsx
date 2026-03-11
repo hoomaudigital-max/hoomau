@@ -83,7 +83,7 @@ const HoomauLandingPage = () => {
         <div className="container flex h-16 items-center justify-between">
           <p className="font-display text-base md:text-lg">HO&apos;OMAU Marketing Digital</p>
           <Button asChild className="cta-neon rounded-full px-5">
-            <a href="#oferta">QUERO MINHA LANDING PAGE</a>
+            <a href="https://pay.kiwify.com.br/PxSs9S1" target="_blank" rel="noreferrer">QUERO MINHA LANDING PAGE</a>
           </Button>
         </div>
       </header>
@@ -122,7 +122,7 @@ const HoomauLandingPage = () => {
 
             <div className="mt-9 flex flex-col gap-3 sm:flex-row">
               <Button asChild size="lg" className="cta-neon rounded-full px-8">
-                <a href="#oferta">QUERO MINHA LANDING PAGE AGORA</a>
+                <a href="https://pay.kiwify.com.br/PxSs9S1" target="_blank" rel="noreferrer">QUERO MINHA LANDING PAGE AGORA</a>
               </Button>
             </div>
             <p className="mt-4 text-sm text-muted-foreground">Investimento único de R$597 (até 10x no cartão)</p>
@@ -233,7 +233,7 @@ const HoomauLandingPage = () => {
             <p className="mt-4 flex items-center gap-2 text-3xl md:text-4xl"><CircleDollarSign className="h-8 w-8 text-primary" />R$597</p>
             <p className="mt-2 text-muted-foreground">ou até 10x no cartão</p>
             <Button asChild className="cta-neon mt-6 w-full rounded-full" size="lg">
-              <a href="#oferta">GARANTIR AGORA</a>
+              <a href="https://pay.kiwify.com.br/PxSs9S1" target="_blank" rel="noreferrer">GARANTIR AGORA</a>
             </Button>
           </article>
         </div>
@@ -264,10 +264,10 @@ const HoomauLandingPage = () => {
         <p className="section-copy mx-auto max-w-xl">Apenas R$597 ou até 10x no cartão</p>
         <div className="mt-8 flex flex-col items-center justify-center gap-3 sm:flex-row">
           <Button asChild size="lg" className="cta-neon rounded-full px-10">
-            <a href="#oferta">QUERO MINHA LANDING PAGE</a>
+            <a href="https://pay.kiwify.com.br/PxSs9S1" target="_blank" rel="noreferrer">QUERO MINHA LANDING PAGE</a>
           </Button>
           <Button asChild size="lg" variant="secondary" className="rounded-full px-10">
-            <a href="https://wa.me/?text=Ol%C3%A1%2C%20quero%20minha%20landing%20page%20profissional%20da%20HO%27OMAU!" target="_blank" rel="noreferrer">
+            <a href="https://wa.me/5521994688431" target="_blank" rel="noreferrer">
               FALAR NO WHATSAPP
             </a>
           </Button>
