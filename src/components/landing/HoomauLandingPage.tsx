@@ -164,8 +164,8 @@ const HoomauLandingPage = () => {
       </section>
 
       <section className="section-wrap pt-0">
-        <h2 className="section-title">Uma Landing Page bem feita pode transformar visitantes em clientes automaticamente.</h2>
-        <p className="section-copy">Com uma estrutura estratégica, sua oferta ganha clareza e confiança para converter todos os dias.</p>
+        <h2 className="section-title">Uma landing page certa transforma interesse em cliente.</h2>
+        <p className="section-copy">Com estrutura estratégica, sua oferta fica clara, sua marca ganha confiança e suas chances de venda aumentam.</p>
         <div className="mt-8 grid gap-4 md:grid-cols-2">
           {opportunityBenefits.map((item) => (
             <div key={item} className="neon-card flex items-center gap-3">
