@@ -2,6 +2,7 @@ import { useMemo, useState, type CSSProperties } from "react";
 import { BadgeCheck, CircleDollarSign, Globe, Rocket, Zap } from "lucide-react";
 import heroMockup from "@/assets/hero-mockup-hoomau.png";
 import hoomauLogoBg from "@/assets/hoomau-logo-bg.jpg";
+import LeadAiChatWidget from "@/components/landing/LeadAiChatWidget";
 import { Button } from "@/components/ui/button";
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion";
 
