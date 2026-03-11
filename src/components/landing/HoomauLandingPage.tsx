@@ -287,7 +287,22 @@ const HoomauLandingPage = () => {
       </section>
 
       <section className="section-wrap pt-0">
-        <h2 className="section-title text-center">FAQ</h2>
+        <h2 className="section-title text-center">Depoimentos de quem já colocou a página no ar</h2>
+        <p className="section-copy mx-auto max-w-3xl text-center">Resultados reais de clientes que aceleraram captação e vendas com a landing page.</p>
+        <div className="mt-8 overflow-hidden [mask-image:linear-gradient(to_right,transparent,black_8%,black_92%,transparent)]">
+          <div className="flex w-max gap-4 animate-testimonials-marquee motion-reduce:animate-none">
+            {[...testimonials, ...testimonials].map((item, index) => (
+              <article key={`${item.name}-${index}`} className="neon-card w-[290px] shrink-0 p-5 md:w-[340px]">
+                <Quote className="h-5 w-5 text-electric" aria-hidden />
+                <p className="mt-3 text-sm leading-relaxed">“{item.quote}”</p>
+                <p className="mt-4 text-sm font-semibold text-primary">{item.name}</p>
+              </article>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      <section className="section-wrap pt-0">
         <Accordion type="single" collapsible className="mx-auto mt-8 w-full max-w-4xl space-y-3">
           {faqs.map((item) => (
             <AccordionItem key={item.q} value={item.q} className="neon-card border-b-0 px-6 py-2">

@@ -121,6 +121,7 @@ export default {
         "accordion-up": "accordion-up 0.2s ease-out",
         float: "float 6s ease-in-out infinite",
         "hero-pulse": "hero-pulse 2.8s cubic-bezier(0.4, 0, 0.2, 1) infinite",
+        "testimonials-marquee": "testimonials-marquee 34s linear infinite",
       },
     },
   },

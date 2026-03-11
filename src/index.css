@@ -78,6 +78,9 @@ All colors MUST be HSL.
     --accent: 195 100% 57%;
     --accent-foreground: 230 36% 6%;
 
+    --success: 142 70% 42%;
+    --success-foreground: 220 22% 97%;
+
     --destructive: 0 72% 46%;
     --destructive-foreground: 220 22% 97%;
 
