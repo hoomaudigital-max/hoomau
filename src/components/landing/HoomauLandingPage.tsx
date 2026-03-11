@@ -2,6 +2,7 @@ import { useMemo, useState, type CSSProperties } from "react";
 import { BadgeCheck, CircleDollarSign, Globe, Rocket, Zap } from "lucide-react";
 import heroMockup from "@/assets/hero-mockup-hoomau.png";
 import hoomauLogoBg from "@/assets/hoomau-logo-bg.jpg";
+import LeadAiChatWidget from "@/components/landing/LeadAiChatWidget";
 import { Button } from "@/components/ui/button";
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion";
 
@@ -289,6 +290,8 @@ const HoomauLandingPage = () => {
           <p className="flex items-center gap-2"><Globe className="h-4 w-4 text-electric" />Landing pages profissionais para escalar resultados.</p>
         </div>
       </footer>
+
+      <LeadAiChatWidget />
     </main>
   );
 };
