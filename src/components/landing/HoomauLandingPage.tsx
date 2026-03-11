@@ -71,7 +71,7 @@ const HoomauLandingPage = () => {
       ({
         "--spot-x": `${spot.x}%`,
         "--spot-y": `${spot.y}%`,
-      }) as React.CSSProperties,
+      }) as CSSProperties,
     [spot],
   );
 
