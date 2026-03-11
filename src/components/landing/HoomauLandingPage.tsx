@@ -95,14 +95,41 @@ const HoomauLandingPage = () => {
         }}
       >
         <div className="spotlight-layer absolute inset-0" style={spotlightStyle} aria-hidden />
-        <div className="relative">
-          <div className="neon-card mx-auto max-w-6xl p-3">
+        <div className="relative mx-auto max-w-6xl">
+          <div className="neon-card p-3">
             <img
               src={heroConversao}
               alt="Landing page de alta conversão em notebook com destaque para geração de clientes"
               loading="lazy"
               className="w-full rounded-xl border"
             />
+          </div>
+
+          <div className="mt-6 space-y-4 text-center">
+            <p className="section-copy mx-auto max-w-4xl">
+              Desenvolvemos sua página de vendas completa em até 24 horas, pronta para captar leads ou fechar vendas — com 1 ano de hospedagem gratuita.
+            </p>
+
+            <div className="mx-auto grid max-w-3xl gap-3 text-left sm:grid-cols-2">
+              {[
+                "Página profissional pronta para conversão",
+                "Entrega rápida (até 24h)",
+                "Hospedagem grátis por 1 ano",
+                "Parcelamento em até 10x",
+              ].map((item) => (
+                <div key={item} className="neon-card flex items-center gap-3 p-4">
+                  <BadgeCheck className="h-5 w-5 text-primary" aria-hidden />
+                  <p>{item}</p>
+                </div>
+              ))}
+            </div>
+
+            <div className="pt-2">
+              <Button asChild size="lg" className="cta-neon rounded-full px-8">
+                <a href="https://pay.kiwify.com.br/PxSs9S1" target="_blank" rel="noreferrer">QUERO MINHA LANDING PAGE AGORA</a>
+              </Button>
+              <p className="mt-4 text-sm text-muted-foreground">Investimento único de R$597 (até 10x no cartão)</p>
+            </div>
           </div>
         </div>
       </section>
