@@ -14,10 +14,10 @@ const quickBenefits = [
 ];
 
 const opportunityBenefits = [
-  "Apresentar sua oferta com clareza",
-  "Gerar autoridade",
-  "Converter visitantes em leads ou vendas",
-  "Facilitar campanhas de tráfego pago",
+  "Transformar visitantes em clientes com mais previsibilidade",
+  "Passar mais confiança e profissionalismo desde o primeiro clique",
+  "Aumentar suas vendas com uma oferta mais clara",
+  "Facilitar campanhas de tráfego pago com página pronta para conversão",
 ];
 
 const delivers = [
