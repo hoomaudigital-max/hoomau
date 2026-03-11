@@ -264,10 +264,10 @@ const HoomauLandingPage = () => {
         <p className="section-copy mx-auto max-w-xl">Apenas R$597 ou até 10x no cartão</p>
         <div className="mt-8 flex flex-col items-center justify-center gap-3 sm:flex-row">
           <Button asChild size="lg" className="cta-neon rounded-full px-10">
-            <a href="#oferta">QUERO MINHA LANDING PAGE</a>
+            <a href="https://pay.kiwify.com.br/PxSs9S1" target="_blank" rel="noreferrer">QUERO MINHA LANDING PAGE</a>
           </Button>
           <Button asChild size="lg" variant="secondary" className="rounded-full px-10">
-            <a href="https://wa.me/?text=Ol%C3%A1%2C%20quero%20minha%20landing%20page%20profissional%20da%20HO%27OMAU!" target="_blank" rel="noreferrer">
+            <a href="https://wa.me/5521994688431" target="_blank" rel="noreferrer">
               FALAR NO WHATSAPP
             </a>
           </Button>
