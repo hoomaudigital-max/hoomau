@@ -62,6 +62,19 @@ const faqs = [
   },
 ];
 
+const testimonials = [
+  { name: "Carla Mendes", quote: "Recebi minha página no mesmo dia e já comecei a captar contatos com mais consistência." },
+  { name: "Ricardo Alves", quote: "A estrutura ficou clara e profissional, meus anúncios começaram a converter melhor." },
+  { name: "Fernanda Costa", quote: "Antes eu perdia clientes no direct, agora eles chegam mais decididos pelo site." },
+  { name: "Bruno Teixeira", quote: "Processo rápido, atendimento ótimo e resultado visível já na primeira campanha." },
+  { name: "Patrícia Nogueira", quote: "Minha oferta ficou muito mais forte, e as mensagens no WhatsApp aumentaram." },
+  { name: "Leandro Martins", quote: "Visual impecável e copy direta, senti mais autoridade na apresentação do serviço." },
+  { name: "Juliana Ribeiro", quote: "Investimento que se pagou rápido, finalmente tenho uma página que vende de verdade." },
+  { name: "André Farias", quote: "Em poucos dias já tive leads mais qualificados entrando pelo formulário." },
+  { name: "Vanessa Lima", quote: "Ficou exatamente como eu precisava para escalar tráfego pago com segurança." },
+  { name: "Gustavo Barros", quote: "Entrega veloz e resultado prático: mais contatos e mais reuniões fechadas." },
+];
+
 const HoomauLandingPage = () => {
   const [spot, setSpot] = useState({ x: 70, y: 28 });
 
