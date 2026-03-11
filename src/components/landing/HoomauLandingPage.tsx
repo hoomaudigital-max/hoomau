@@ -245,14 +245,14 @@ const HoomauLandingPage = () => {
 
       <section id="oferta" className="section-wrap pt-0">
         <div className="neon-card border-primary/50 text-center">
-          <h2 className="section-title">Tenha sua Landing Page profissional em até 24 horas</h2>
+          <h2 className="section-title">Tenha sua landing page profissional em até 24 horas</h2>
           <div className="mt-8 grid gap-4 text-left md:grid-cols-2">
             {[
-              "landing page profissional",
-              "estrutura pensada para conversão",
-              "publicação online",
-              "hospedagem grátis por 1 ano",
-              "suporte inicial",
+              "landing page profissional pensada para gerar clientes",
+              "estrutura estratégica focada em conversão",
+              "publicação online rápida",
+              "1 ano de hospedagem gratuita",
+              "suporte inicial para começar com segurança",
             ].map((item) => (
               <div key={item} className="flex items-center gap-3 rounded-xl border bg-secondary/40 p-4">
                 <BadgeCheck className="h-5 w-5 text-electric" aria-hidden />
