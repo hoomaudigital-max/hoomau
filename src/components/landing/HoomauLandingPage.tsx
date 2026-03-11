@@ -222,7 +222,7 @@ const HoomauLandingPage = () => {
       </section>
 
       <section className="section-wrap pt-0">
-        <h2 className="section-title">Quanto custaria criar isso separadamente?</h2>
+        <h2 className="section-title">Quanto custaria gerar esse resultado separadamente?</h2>
         <div className="mt-8 grid gap-4 lg:grid-cols-2">
           <article className="neon-card">
             <ul className="space-y-3 text-muted-foreground">
