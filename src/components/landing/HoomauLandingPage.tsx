@@ -78,8 +78,11 @@ const HoomauLandingPage = () => {
     <main className="relative overflow-hidden">
       <header className="sticky top-0 z-30 border-b bg-background/85 backdrop-blur-md">
         <div className="container flex h-16 items-center justify-between">
-          <p className="font-display text-base md:text-lg">HO&apos;OMAU Marketing Digital</p>
-          <Button asChild className="cta-neon rounded-full px-5">
+          <div className="leading-tight">
+            <p className="font-display text-base md:text-lg">HOOMAU</p>
+            <p className="text-[11px] font-medium uppercase tracking-[0.12em] text-muted-foreground md:text-xs">Marketing Digital</p>
+          </div>
+          <Button asChild size="sm" className="cta-neon rounded-full px-3 text-[11px] md:px-4 md:text-xs">
             <a href="https://pay.kiwify.com.br/PxSs9S1" target="_blank" rel="noreferrer">QUERO MINHA LANDING PAGE</a>
           </Button>
         </div>
