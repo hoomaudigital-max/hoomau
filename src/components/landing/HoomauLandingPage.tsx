@@ -203,7 +203,7 @@ const HoomauLandingPage = () => {
         <div className="neon-card mt-6">
           <h3 className="text-xl">Domínio</h3>
           <p className="mt-2 text-muted-foreground">
-            O domínio não está incluso pois precisa ficar no nome do cliente. Custo médio aproximado: R$40 por ano.
+            O domínio não está incluso porque precisa ficar no nome do cliente. Custo médio aproximado: R$40 por ano.
           </p>
           <p className="mt-3 text-sm text-muted-foreground">Pode ser comprado em Registro.br, Hostinger ou GoDaddy.</p>
         </div>
