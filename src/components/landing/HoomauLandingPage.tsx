@@ -28,11 +28,11 @@ const delivers = [
 ];
 
 const steps = [
-  "Você realiza a compra",
-  "Envia informações do seu negócio",
-  "Criamos sua landing page",
-  "Publicamos sua página online",
-  "Domínio: não incluso (fica no nome do cliente)",
+  "Você garante sua landing page",
+  "Envia as informações essenciais do seu negócio",
+  "Nossa equipe cria sua página com foco em conversão",
+  "Publicamos tudo online em até 24h",
+  "Seu domínio fica no seu nome (mais segurança para sua marca)",
 ];
 
 const idealFor = [
