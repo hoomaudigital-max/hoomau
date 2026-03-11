@@ -111,6 +111,10 @@ export default {
           "42%": { transform: "scale(1.012)" },
           "56%": { transform: "scale(1)" },
         },
+        "testimonials-marquee": {
+          "0%": { transform: "translateX(-50%)" },
+          "100%": { transform: "translateX(0%)" },
+        },
       },
       animation: {
         "accordion-down": "accordion-down 0.2s ease-out",
