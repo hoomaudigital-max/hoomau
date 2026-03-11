@@ -83,7 +83,7 @@ const HoomauLandingPage = () => {
         <div className="container flex h-16 items-center justify-between">
           <p className="font-display text-base md:text-lg">HO&apos;OMAU Marketing Digital</p>
           <Button asChild className="cta-neon rounded-full px-5">
-            <a href="#oferta">QUERO MINHA LANDING PAGE</a>
+            <a href="https://pay.kiwify.com.br/PxSs9S1" target="_blank" rel="noreferrer">QUERO MINHA LANDING PAGE</a>
           </Button>
         </div>
       </header>
