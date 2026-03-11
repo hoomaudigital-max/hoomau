@@ -242,8 +242,8 @@ const HoomauLandingPage = () => {
           </article>
           <article className="neon-card border-primary/50">
             <p className="text-sm uppercase tracking-[0.2em] text-primary">Oferta atual</p>
-            <p className="mt-4 flex items-center gap-2 text-3xl md:text-4xl"><CircleDollarSign className="h-8 w-8 text-primary" />R$597</p>
-            <p className="mt-2 text-muted-foreground">Apenas R$597 ou até 12x no cartão.</p>
+            <p className="mt-4 flex items-center gap-2 text-4xl font-extrabold md:text-5xl"><CircleDollarSign className="h-9 w-9 text-primary" /><span className="bg-brand-gradient bg-clip-text text-transparent drop-shadow-[0_0_20px_hsl(var(--primary)/0.55)]">R$597</span></p>
+            <p className="mt-2 text-success">Apenas R$597 ou até 12x no cartão.</p>
             <Button asChild className="cta-neon mt-6 w-full rounded-full" size="lg">
               <a href="https://pay.kiwify.com.br/PxSs9S1" target="_blank" rel="noreferrer">GARANTIR AGORA</a>
             </Button>
