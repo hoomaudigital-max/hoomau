@@ -110,16 +110,16 @@ const HoomauLandingPage = () => {
               Desenvolvemos sua página de vendas completa em até 24 horas, pronta para captar leads ou fechar vendas — com 1 ano de hospedagem gratuita.
             </p>
 
-            <div className="mx-auto grid max-w-3xl gap-3 text-left sm:grid-cols-2">
+            <div className="mx-auto grid max-w-3xl gap-2 text-left sm:grid-cols-2">
               {[
                 "Página profissional pronta para conversão",
                 "Entrega rápida (até 24h)",
                 "Hospedagem grátis por 1 ano",
                 "Parcelamento em até 10x",
               ].map((item) => (
-                <div key={item} className="neon-card flex items-center gap-3 p-4">
-                  <BadgeCheck className="h-5 w-5 text-primary" aria-hidden />
-                  <p>{item}</p>
+                <div key={item} className="neon-card flex items-center gap-2 p-2.5">
+                  <BadgeCheck className="h-4 w-4 text-primary" aria-hidden />
+                  <p className="text-sm leading-tight">{item}</p>
                 </div>
               ))}
             </div>
