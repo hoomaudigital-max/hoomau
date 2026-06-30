@@ -1,0 +1,13 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "rewrites": [
+    {
+      "source": "/food",
+      "destination": "https://kind-context-curator.vercel.app/food"
+    },
+    {
+      "source": "/food/:path*",
+      "destination": "https://kind-context-curator.vercel.app/:path*"
+    }
+  ]
+}
